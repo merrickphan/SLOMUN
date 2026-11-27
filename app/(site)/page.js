@@ -39,8 +39,8 @@ export default function Home() {
             <p className="serif">
               This session features four committees that span the past, present, and future. Delegates in <b>SOCHUM</b> will
               take on questions of human rights, while our <b>CRISPR</b> committee will confront the ethics of genetic
-              engineering. In our <b>Early WWII</b> crisis committee, delegates will step into the roles of real commanders in
-              1939, where every decision plays out live on an interactive map. At the <b>AGI Summit</b>, delegates will race
+              engineering. In our <b>Ad Hoc</b> crisis committee, delegates
+              will learn their topic only on the day of the conference. At the <b>AGI Summit</b>, delegates will race
               to set guardrails on artificial intelligence before it outpaces the world&rsquo;s ability to govern it. Across
               all four scopes, we hope that delegates will leave with a broader view of the world, and the confidence to lead!
             </p>
