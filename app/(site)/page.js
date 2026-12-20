@@ -10,7 +10,7 @@ export default function Home() {
         <div className="hero-content">
           <p className="hero-eyebrow roll" style={{ '--d': '0s' }}>The Second Session</p>
           <h1 className="hero-title roll" style={{ '--d': '.08s' }}>San Luis Obispo Model United Nations</h1>
-          <p className="hero-meta roll" style={{ '--d': '.5s' }}>April 3–4, 2027</p>
+          <p className="hero-meta roll" style={{ '--d': '.5s' }}>March 13–14, 2027</p>
           <div className="roll" style={{ '--d': '.6s' }}>
             <Button href="/register" variant="white" arrow={false}>Register Here</Button>
           </div>
@@ -39,8 +39,8 @@ export default function Home() {
             <p className="serif">
               This session features four committees that span the past, present, and future. Delegates in <b>SOCHUM</b> will
               take on questions of human rights, while our <b>CRISPR</b> committee will confront the ethics of genetic
-              engineering. In our <b>Early WWII</b> crisis committee, delegates will step into the roles of real commanders in
-              1939, where every decision plays out live on an interactive map. At the <b>AGI Summit</b>, delegates will race
+              engineering. In our <b>Ad Hoc</b> crisis committee, delegates
+              will learn their topic only on the day of the conference. At the <b>AGI Summit</b>, delegates will race
               to set guardrails on artificial intelligence before it outpaces the world&rsquo;s ability to govern it. Across
               all four scopes, we hope that delegates will leave with a broader view of the world, and the confidence to lead!
             </p>
@@ -49,7 +49,7 @@ export default function Home() {
               share their ideas. Should you have any questions or concerns before the conference, please do not hesitate to
               reach out to us!
             </p>
-            <p className="serif">We look forward to welcoming you to San Luis Obispo MUN II on April 3 and 4, 2027!</p>
+            <p className="serif">We look forward to welcoming you to San Luis Obispo MUN II on March 13 and 14, 2027!</p>
             <p className="serif">Sincerely,</p>
             <div className="sg-signatures">
               <img className="sig-diya" src="/images/signature-diya-menon.png" alt="Signature of Diya Menon" />
